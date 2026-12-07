@@ -35,6 +35,11 @@
       "identifier": "10.3847/1538-4365/aeb2f8",
       "relation": "isSupplementTo",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://ascl.net/2610.005",
+      "relation": "isReferencedBy",
+      "scheme": "url"
     }
   ]
 }

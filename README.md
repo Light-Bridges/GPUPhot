@@ -6,6 +6,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23098402.svg)](https://doi.org/10.5281/zenodo.23098402)
 [![Documentation Status](https://readthedocs.org/projects/gpuphot/badge/?version=latest)](https://gpuphot.readthedocs.io/en/latest/?badge=latest)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.32375-b31b1b.svg)](https://arxiv.org/abs/2609.32375)
+[![ascl:2610.005](https://img.shields.io/badge/ascl-2610.005-blue.svg?colorB=262255)](https://ascl.net/2610.005)
 
 
 GPUPhot is a Python library designed for high-performance photometry and astrometry of astronomical images. It leverages the power of NVIDIA GPUs (via CuPy) for accelerated computation and Celery for distributed processing, enabling fast and scalable analysis of large FITS image datasets.
@@ -205,7 +206,7 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
   *Light-Bridges/GPUPhot: GPUPhot v1.0.1*. Zenodo. [doi:10.5281/zenodo.23098402](https://doi.org/10.5281/zenodo.23098402).
 
 - **ASCL Indexing:**  
-  GPUPhot is registered in the [Astrophysics Source Code Library](https://ascl.net/) (`ascl:XXXX.XXX`) and indexed by NASA ADS (`YYYYascl.soft...S`).
+  GPUPhot is registered in the [Astrophysics Source Code Library](https://ascl.net/2610.005) (`ascl:2610.005`) and indexed by NASA ADS ([`2026ascl.soft10005L`](https://ui.adsabs.harvard.edu/abs/2026ascl.soft10005L/abstract)).
 
 ```bibtex
 @article{gpuphot2026,
@@ -248,11 +249,16 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
 }
 
 @software{gpuphot_ascl,
-  author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino and Licandro, Javier},
-  title         = {{GPUPhot: A GPU-Accelerated Framework for Astronomical Photometry and Astrometry}},
-  howpublished  = {Astrophysics Source Code Library},
+  author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
+  title         = {{GPUPhot: GPU-accelerated photometry and astrometry of astronomical images}},
+  howpublished  = {Astrophysics Source Code Library, record ascl:2610.005},
+  month         = oct,
   year          = {2026},
-  note          = {ascl:XXXX.XXX}
+  eid           = {ascl:2610.005},
+  archivePrefix = {ascl},
+  eprint        = {2610.005},
+  adsurl        = {https://ui.adsabs.harvard.edu/abs/2026ascl.soft10005L},
+  url           = {https://ascl.net/2610.005}
 }
 ```
 

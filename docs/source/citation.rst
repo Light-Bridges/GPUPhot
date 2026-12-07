@@ -27,10 +27,10 @@ GPUPhot is archived in Zenodo with a permanent Digital Object Identifier:
 Astrophysics Source Code Library (ASCL)
 ---------------------------------------
 
-GPUPhot is registered in the `Astrophysics Source Code Library <https://ascl.net/>`_:
+GPUPhot is registered in the `Astrophysics Source Code Library <https://ascl.net/2610.005>`_:
 
-* **ASCL Record:** ``ascl:XXXX.XXX``
-* **NASA ADS Bibcode:** ``YYYYascl.soft...S``
+* **ASCL Record:** `ascl:2610.005 <https://ascl.net/2610.005>`_
+* **NASA ADS Bibcode:** `2026ascl.soft10005L <https://ui.adsabs.harvard.edu/abs/2026ascl.soft10005L/abstract>`_
 
 When citing the code package directly in papers using the standard AASTeX/ASCL convention:
 
@@ -83,11 +83,16 @@ BibTeX Entries
    }
 
    @software{gpuphot_ascl,
-     author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino and Licandro, Javier},
-     title         = {{GPUPhot: A GPU-Accelerated Framework for Astronomical Photometry and Astrometry}},
-     howpublished  = {Astrophysics Source Code Library},
+     author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
+     title         = {{GPUPhot: GPU-accelerated photometry and astrometry of astronomical images}},
+     howpublished  = {Astrophysics Source Code Library, record ascl:2610.005},
+     month         = oct,
      year          = {2026},
-     note          = {ascl:XXXX.XXX}
+     eid           = {ascl:2610.005},
+     archivePrefix = {ascl},
+     eprint        = {2610.005},
+     adsurl        = {https://ui.adsabs.harvard.edu/abs/2026ascl.soft10005L},
+     url           = {https://ascl.net/2610.005}
    }
 
 Acknowledgements
