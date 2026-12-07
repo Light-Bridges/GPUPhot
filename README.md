@@ -194,11 +194,11 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
 
 - **Framework & Distributed Pipeline (Paper):**  
   Lemes-Perera, S., Alarcon, M. R., Serra-Ricart, M., & Caballero-Gil, P. (2026).  
-  *"GPUPHOT: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*, Submitted to Astronomy and Computing. arXiv:2609.32375 [astro-ph.IM]. [doi:10.48550/arXiv.2609.32375](https://doi.org/10.48550/arXiv.2609.32375).
+  *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*, Submitted to Astronomy and Computing. arXiv:2609.32375 [astro-ph.IM]. [doi:10.48550/arXiv.2609.32375](https://doi.org/10.48550/arXiv.2609.32375).
 
 - **Kernel-Based Algorithms (Companion Paper):**  
   Alarcon, M. R., Lemes-Perera, S., Serra-Ricart, M., & Licandro, J. (2026).  
-  *"GPUPHOT: Kernel-Based Algorithms for Point-Source Detection and Photometry with a Spatially Variable PSF"*, The Planetary Science Journal (in preparation).
+  *"GPUPhot: Kernel-based Algorithms for Point-source Detection and Photometry with a Spatially Variable Point-spread Function"*, The Astrophysical Journal Supplement Series, 287(2), 69. [doi:10.3847/1538-4365/aeb2f8](https://doi.org/10.3847/1538-4365/aeb2f8) ([arXiv:2611.03753](https://arxiv.org/abs/2611.03753)).
 
 - **Software Archive (Zenodo):**  
   Lemes-Perera, S., & Alarcon, M. R. (2026).  
@@ -210,7 +210,7 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
 ```bibtex
 @article{gpuphot2026,
   author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
-  title         = {{GPUPHOT: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
+  title         = {{GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
   journal       = {arXiv preprint arXiv:2609.32375},
   year          = {2026},
   eprint        = {2609.32375},
@@ -222,10 +222,18 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
 
 @article{gpuphot_algorithms2026,
   author        = {Alarcon, Miguel R. and Lemes-Perera, Samuel and Serra-Ricart, Miquel and Licandro, Javier},
-  title         = {{GPUPHOT: Kernel-Based Algorithms for Point-Source Detection and Photometry with a Spatially Variable PSF}},
-  journal       = {The Planetary Science Journal},
+  title         = {{GPUPhot: Kernel-based Algorithms for Point-source Detection and Photometry with a Spatially Variable Point-spread Function}},
+  journal       = {The Astrophysical Journal Supplement Series},
+  volume        = {287},
+  number        = {2},
+  pages         = {69},
+  month         = dec,
   year          = {2026},
-  note          = {In preparation}
+  doi           = {10.3847/1538-4365/aeb2f8},
+  url           = {https://doi.org/10.3847/1538-4365/aeb2f8},
+  eprint        = {2611.03753},
+  archivePrefix = {arXiv},
+  primaryClass  = {astro-ph.IM}
 }
 
 @software{gpuphot_zenodo,

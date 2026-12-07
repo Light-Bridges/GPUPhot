@@ -8,13 +8,13 @@ Companion Manuscripts
 
 1. **Framework & Distributed Architecture (Paper):**
    Lemes-Perera, S., Alarcon, M. R., Serra-Ricart, M., & Caballero-Gil, P.
-   *"GPUPHOT: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*,
+   *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*,
    *Astronomy and Computing* (submitted, 2026). `arXiv:2609.32375 <https://arxiv.org/abs/2609.32375>`_ [astro-ph.IM], `doi:10.48550/arXiv.2609.32375 <https://doi.org/10.48550/arXiv.2609.32375>`_.
 
 2. **Kernel-Based Photometric Algorithms (Companion Paper):**
    Alarcon, M. R., Lemes-Perera, S., Serra-Ricart, M., & Licandro, J.
-   *"GPUPHOT: Kernel-Based Algorithms for Point-Source Detection and Photometry with a Spatially Variable PSF"*,
-   *The Planetary Science Journal* (in preparation, 2026).
+   *"GPUPhot: Kernel-based Algorithms for Point-source Detection and Photometry with a Spatially Variable Point-spread Function"*,
+   *The Astrophysical Journal Supplement Series*, 287(2), 69 (2026). `doi:10.3847/1538-4365/aeb2f8 <https://doi.org/10.3847/1538-4365/aeb2f8>`_, `arXiv:2611.03753 <https://arxiv.org/abs/2611.03753>`_ [astro-ph.IM].
 
 Persistent Software Archive (Zenodo)
 ------------------------------------
@@ -45,7 +45,7 @@ BibTeX Entries
 
    @article{gpuphot2026,
      author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
-     title         = {{GPUPHOT: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
+     title         = {{GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
      journal       = {arXiv preprint arXiv:2609.32375},
      year          = {2026},
      eprint        = {2609.32375},
@@ -57,10 +57,18 @@ BibTeX Entries
 
    @article{gpuphot_algorithms2026,
      author        = {Alarcon, Miguel R. and Lemes-Perera, Samuel and Serra-Ricart, Miquel and Licandro, Javier},
-     title         = {{GPUPHOT: Kernel-Based Algorithms for Point-Source Detection and Photometry with a Spatially Variable PSF}},
-     journal       = {The Planetary Science Journal},
+     title         = {{GPUPhot: Kernel-based Algorithms for Point-source Detection and Photometry with a Spatially Variable Point-spread Function}},
+     journal       = {The Astrophysical Journal Supplement Series},
+     volume        = {287},
+     number        = {2},
+     pages         = {69},
+     month         = dec,
      year          = {2026},
-     note          = {In preparation}
+     doi           = {10.3847/1538-4365/aeb2f8},
+     url           = {https://doi.org/10.3847/1538-4365/aeb2f8},
+     eprint        = {2611.03753},
+     archivePrefix = {arXiv},
+     primaryClass  = {astro-ph.IM}
    }
 
    @software{gpuphot_zenodo,

@@ -30,6 +30,11 @@
       "identifier": "https://arxiv.org/abs/2609.32375",
       "relation": "isSupplementTo",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.3847/1538-4365/aeb2f8",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
     }
   ]
 }
