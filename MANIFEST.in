@@ -3,6 +3,7 @@ include README.md
 include USAGE.md
 include INSTALL.md
 include DOCKER.md
+include CITATION.cff
 include codemeta.json
 include .zenodo.json
 include requirements.txt

@@ -9,7 +9,7 @@ Companion Manuscripts
 1. **Framework & Distributed Architecture (Paper):**
    Lemes-Perera, S., Alarcon, M. R., Serra-Ricart, M., & Caballero-Gil, P.
    *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*,
-   *Astronomy and Computing* (submitted, 2026). `arXiv:2609.32375 <https://arxiv.org/abs/2609.32375>`_ [astro-ph.IM], `doi:10.48550/arXiv.2609.32375 <https://doi.org/10.48550/arXiv.2609.32375>`_.
+   *Astronomy and Computing*, 101238 (2026). `doi:10.1016/j.ascom.2026.101238 <https://doi.org/10.1016/j.ascom.2026.101238>`_, `arXiv:2609.32375 <https://arxiv.org/abs/2609.32375>`_ [astro-ph.IM].
 
 2. **Kernel-Based Photometric Algorithms (Companion Paper):**
    Alarcon, M. R., Lemes-Perera, S., Serra-Ricart, M., & Licandro, J.
@@ -46,13 +46,15 @@ BibTeX Entries
    @article{gpuphot2026,
      author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
      title         = {{GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
-     journal       = {arXiv preprint arXiv:2609.32375},
+     journal       = {Astronomy and Computing},
+     pages         = {101238},
+     month         = dec,
      year          = {2026},
+     doi           = {10.1016/j.ascom.2026.101238},
+     url           = {https://doi.org/10.1016/j.ascom.2026.101238},
      eprint        = {2609.32375},
      archivePrefix = {arXiv},
-     primaryClass  = {astro-ph.IM},
-     doi           = {10.48550/arXiv.2609.32375},
-     note          = {Submitted to Astronomy and Computing}
+     primaryClass  = {astro-ph.IM}
    }
 
    @article{gpuphot_algorithms2026,

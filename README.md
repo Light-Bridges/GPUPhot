@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23098402.svg)](https://doi.org/10.5281/zenodo.23098402)
 [![Documentation Status](https://readthedocs.org/projects/gpuphot/badge/?version=latest)](https://gpuphot.readthedocs.io/en/latest/?badge=latest)
+[![Paper DOI](https://img.shields.io/badge/A%26C-10.1016%2Fj.ascom.2026.101238-blue.svg)](https://doi.org/10.1016/j.ascom.2026.101238)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.32375-b31b1b.svg)](https://arxiv.org/abs/2609.32375)
 [![ascl:2610.005](https://img.shields.io/badge/ascl-2610.005-blue.svg?colorB=262255)](https://ascl.net/2610.005)
 
@@ -195,7 +196,7 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
 
 - **Framework & Distributed Pipeline (Paper):**  
   Lemes-Perera, S., Alarcon, M. R., Serra-Ricart, M., & Caballero-Gil, P. (2026).  
-  *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*, Submitted to Astronomy and Computing. arXiv:2609.32375 [astro-ph.IM]. [doi:10.48550/arXiv.2609.32375](https://doi.org/10.48550/arXiv.2609.32375).
+  *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*, Astronomy and Computing, 101238. [doi:10.1016/j.ascom.2026.101238](https://doi.org/10.1016/j.ascom.2026.101238) ([arXiv:2609.32375](https://arxiv.org/abs/2609.32375)).
 
 - **Kernel-Based Algorithms (Companion Paper):**  
   Alarcon, M. R., Lemes-Perera, S., Serra-Ricart, M., & Licandro, J. (2026).  
@@ -212,13 +213,15 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
 @article{gpuphot2026,
   author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
   title         = {{GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
-  journal       = {arXiv preprint arXiv:2609.32375},
+  journal       = {Astronomy and Computing},
+  pages         = {101238},
+  month         = dec,
   year          = {2026},
+  doi           = {10.1016/j.ascom.2026.101238},
+  url           = {https://doi.org/10.1016/j.ascom.2026.101238},
   eprint        = {2609.32375},
   archivePrefix = {arXiv},
-  primaryClass  = {astro-ph.IM},
-  doi           = {10.48550/arXiv.2609.32375},
-  note          = {Submitted to Astronomy and Computing}
+  primaryClass  = {astro-ph.IM}
 }
 
 @article{gpuphot_algorithms2026,

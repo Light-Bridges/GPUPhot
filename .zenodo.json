@@ -27,6 +27,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "10.1016/j.ascom.2026.101238",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
       "identifier": "https://arxiv.org/abs/2609.32375",
       "relation": "isSupplementTo",
       "scheme": "url"

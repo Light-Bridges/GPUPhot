@@ -1,0 +1,93 @@
+cff-version: 1.2.0
+message: "If you use GPUPhot in scientific research or publications, please cite it using the metadata below."
+type: software
+title: "GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"
+version: 1.0.3
+doi: 10.5281/zenodo.23098402
+date-released: '2026-12-28'
+license: MIT
+repository-code: "https://github.com/Light-Bridges/GPUPhot"
+url: "https://gpuphot.readthedocs.io"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23098402
+    description: "Zenodo software and benchmark archive (v1.0.1)"
+  - type: other
+    value: "ascl:2610.005"
+    description: "Astrophysics Source Code Library record"
+  - type: url
+    value: "https://ascl.net/2610.005"
+    description: "Astrophysics Source Code Library permalink"
+authors:
+  - family-names: Lemes-Perera
+    given-names: Samuel
+    email: samuel@lightbridges.es
+    orcid: "https://orcid.org/0000-0003-1044-154X"
+    affiliation: "Light Bridges S.L., Universidad de La Laguna (ULL), Instituto Tecnológico y de Energías Renovables (ITER)"
+  - family-names: Alarcon
+    given-names: "Miguel R."
+    orcid: "https://orcid.org/0000-0002-8134-2592"
+    affiliation: "Light Bridges S.L., Instituto de Astrofísica de Canarias (IAC), Universidad de La Laguna (ULL)"
+  - family-names: Serra-Ricart
+    given-names: Miquel
+    orcid: "https://orcid.org/0000-0002-2394-0711"
+    affiliation: "Light Bridges S.L., Instituto de Astrofísica de Canarias (IAC), Universidad de La Laguna (ULL)"
+  - family-names: Caballero-Gil
+    given-names: Pino
+    orcid: "https://orcid.org/0000-0002-0859-5876"
+    affiliation: "Universidad de La Laguna (ULL)"
+keywords:
+  - astronomy
+  - photometry
+  - astrometry
+  - gpu-acceleration
+  - cuda
+  - cupy
+  - cuml
+  - distributed-systems
+  - celery
+preferred-citation:
+  type: article
+  title: "GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"
+  authors:
+    - family-names: Lemes-Perera
+      given-names: Samuel
+      orcid: "https://orcid.org/0000-0003-1044-154X"
+    - family-names: Alarcon
+      given-names: "Miguel R."
+      orcid: "https://orcid.org/0000-0002-8134-2592"
+    - family-names: Serra-Ricart
+      given-names: Miquel
+      orcid: "https://orcid.org/0000-0002-2394-0711"
+    - family-names: Caballero-Gil
+      given-names: Pino
+      orcid: "https://orcid.org/0000-0002-0859-5876"
+  journal: "Astronomy and Computing"
+  start: 101238
+  month: 12
+  year: 2026
+  doi: 10.1016/j.ascom.2026.101238
+  url: "https://doi.org/10.1016/j.ascom.2026.101238"
+references:
+  - type: article
+    title: "GPUPhot: Kernel-based Algorithms for Point-source Detection and Photometry with a Spatially Variable Point-spread Function"
+    authors:
+      - family-names: Alarcon
+        given-names: "Miguel R."
+        orcid: "https://orcid.org/0000-0002-8134-2592"
+      - family-names: Lemes-Perera
+        given-names: Samuel
+        orcid: "https://orcid.org/0000-0003-1044-154X"
+      - family-names: Serra-Ricart
+        given-names: Miquel
+        orcid: "https://orcid.org/0000-0002-2394-0711"
+      - family-names: Licandro
+        given-names: Javier
+    journal: "The Astrophysical Journal Supplement Series"
+    volume: 287
+    issue: 2
+    start: 69
+    month: 12
+    year: 2026
+    doi: 10.3847/1538-4365/aeb2f8
+    url: "https://doi.org/10.3847/1538-4365/aeb2f8"
