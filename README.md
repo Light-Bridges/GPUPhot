@@ -195,8 +195,8 @@ To enable astrometric calibration, you need to download the `astrometry.net` ind
 If you use **GPUPhot** in scientific research or publications, please cite the framework paper and reference the Zenodo archive and Astrophysics Source Code Library (ASCL) record:
 
 - **Framework & Distributed Pipeline (Paper):**  
-  Lemes-Perera, S., Alarcon, M. R., Serra-Ricart, M., & Caballero-Gil, P. (2026).  
-  *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*, Astronomy and Computing, 101238. [doi:10.1016/j.ascom.2026.101238](https://doi.org/10.1016/j.ascom.2026.101238) ([arXiv:2609.32375](https://arxiv.org/abs/2609.32375)).
+  Lemes-Perera, S., Alarcon, M. R., Serra-Ricart, M., & Caballero-Gil, P. (2027).  
+  *"GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction"*, Astronomy and Computing, 59, 101238. [doi:10.1016/j.ascom.2026.101238](https://doi.org/10.1016/j.ascom.2026.101238) ([arXiv:2609.32375](https://arxiv.org/abs/2609.32375)).
 
 - **Kernel-Based Algorithms (Companion Paper):**  
   Alarcon, M. R., Lemes-Perera, S., Serra-Ricart, M., & Licandro, J. (2026).  
@@ -210,13 +210,15 @@ If you use **GPUPhot** in scientific research or publications, please cite the f
   GPUPhot is registered in the [Astrophysics Source Code Library](https://ascl.net/2610.005) (`ascl:2610.005`) and indexed by NASA ADS ([`2026ascl.soft10005L`](https://ui.adsabs.harvard.edu/abs/2026ascl.soft10005L/abstract)).
 
 ```bibtex
-@article{gpuphot2026,
+@article{gpuphot2027,
   author        = {Lemes-Perera, Samuel and Alarcon, Miguel R. and Serra-Ricart, Miquel and Caballero-Gil, Pino},
   title         = {{GPUPhot: A Python Framework for High-Performance GPU-Accelerated Photometry and Distributed Astronomical Data Reduction}},
   journal       = {Astronomy and Computing},
+  volume        = {59},
   pages         = {101238},
-  month         = dec,
-  year          = {2026},
+  month         = apr,
+  year          = {2027},
+  issn          = {2213-1337},
   doi           = {10.1016/j.ascom.2026.101238},
   url           = {https://doi.org/10.1016/j.ascom.2026.101238},
   eprint        = {2609.32375},

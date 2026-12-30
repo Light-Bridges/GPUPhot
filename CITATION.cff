@@ -63,9 +63,11 @@ preferred-citation:
       given-names: Pino
       orcid: "https://orcid.org/0000-0002-0859-5876"
   journal: "Astronomy and Computing"
+  volume: 59
   start: 101238
-  month: 12
-  year: 2026
+  month: 4
+  year: 2027
+  issn: "2213-1337"
   doi: 10.1016/j.ascom.2026.101238
   url: "https://doi.org/10.1016/j.ascom.2026.101238"
 references:
